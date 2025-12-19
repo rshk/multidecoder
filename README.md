@@ -30,8 +30,6 @@ Via [chardet](https://pypi.org/project/chardet/):
 
 ## Install
 
-TODO: install via pipx (as a tool) or pip/uv (as a library)
-
 The recommended way to install this is via [pipx](https://pipx.pypa.io/stable/installation/):
 
     pipx install text-multidecoder
@@ -46,6 +44,14 @@ Or run from a source code checkout:
     cd ./multidecoder
     uv sync
     uv run multidecoder
+
+Install via pip:
+
+    pip install text-multidecoder
+
+Add to your uv project as a dependency:
+
+    uv add text-multidecoder
 
 
 ## Command-line usage
