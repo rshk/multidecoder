@@ -32,17 +32,45 @@ Via [chardet](https://pypi.org/project/chardet/):
 
 TODO: install via pipx (as a tool) or pip/uv (as a library)
 
+The recommended way to install this is via [pipx](https://pipx.pypa.io/stable/installation/):
+
+    pipx install text-multidecoder
+
+Or from git:
+
+    pipx install git+https://github.com/rshk/multidecoder.git@main
+
+Or run from a source code checkout:
+
+    git clone https://github.com/rshk/multidecoder.git
+    cd ./multidecoder
+    uv sync
+    uv run multidecoder
+
 
 ## Command-line usage
 
-TODO
+    multidecoder -t "string to decode"
+    multidecoder < decodeme.txt
 
 
-## Programmatical usage
+## Library usage
 
-TODO
+    from multidecoder import multidecode, display_result
+
+    results = multidecode(text, max_depth=10)
+    display_result(results, sys.stdout)
 
 
 ## Contributing
 
-TODO: guidelines for accepting new encodings
+Just open an issue or pull request on gituhb.
+
+If your're contributing a decoder, place short ones (max 10 lines or
+so) inside the `basic` module. Longer ones should be placed in their
+own module.
+
+Decoders carrying extra dependencies should probably be made optional,
+and possibly installed as "extras". Support for optional decoders is
+not implemented yet, but please do reach out if this is something you
+might need.
